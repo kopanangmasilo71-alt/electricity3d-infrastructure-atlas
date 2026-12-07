@@ -1,0 +1,6 @@
+{
+  "name": "LEC 3D Infrastructure Atlas",
+  "description": "Field-Verified 3D Electricity Infrastructure Mapping and Network Management System for Lesotho Electricity Company (LEC) — Maseru Pilot Prototype.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
